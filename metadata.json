@@ -1,0 +1,6 @@
+{
+  "name": "MIVED ETL Studio",
+  "description": "Workbench de ingeniería de datos y generador de pipeline Python ETL para licencias de construcción del MIVED en República Dominicana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
